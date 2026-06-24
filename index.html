@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Birthday Story</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<div class="netflix-intro" id="intro">
+  <div class="intro-text">A Story For You</div>
+</div>
+
+<div class="floaters"></div>
+
+<!-- SCENES -->
+
+<section class="scene active" id="scene1">
+  <h1>Happy Birthday, Homie</h1>
+  <p>June 28th.</p>
+  <p>Another year older.</p>
+  <p>Still the same person I'd choose to talk to about absolutely nothing.</p>
+  <button onclick="nextScene()">Start</button>
+</section>
+
+<section class="scene" id="scene2">
+  <p>It's funny...</p>
+  <p>How someone becomes part of your everyday life</p>
+  <p>without noticing the exact moment it happened.</p>
+  <button onclick="nextScene()">Continue</button>
+</section>
+
+<section class="scene" id="scene3">
+  <p>Since 17/01/2021,</p>
+  <p>there were thousands of conversations, jokes, days...</p>
+  <p>and memories I never planned to keep.</p>
+  <button onclick="nextScene()">Continue</button>
+</section>
+
+<section class="scene" id="scene4">
+  <p>You became one of those people</p>
+  <p>my brain randomly thinks about.</p>
+  <button onclick="nextScene()">Continue</button>
+</section>
+
+<section class="scene" id="scene5">
+  <p>And honestly...</p>
+  <p>talking to you still feels easy.</p>
+  <button onclick="nextScene()">Continue</button>
+</section>
+
+<section class="scene" id="scene6">
+  <p id="typing"></p>
+  <button onclick="nextScene()">Continue</button>
+</section>
+
+<section class="scene" id="scene7">
+  <h2>Make a wish 🎂</h2>
+
+  <div class="cake">
+    <div class="candle"></div>
+    <div class="flame" id="flame"></div>
+  </div>
+
+  <button onclick="blow()">Blow</button>
+</section>
+
+<section class="scene" id="scene8">
+    <h1>Happy Birthday, Homie 🤍</h1>
+  <p>
+    If I could choose one thing for the future...<br><br>
+    I'd choose more time with you.<br>
+    More memories. More laughs.<br>
+    More ordinary days that somehow become special.<br><br>
+    And maybe... just maybe...<br>
+    our next chapter will be even bigger.
+  </p>
+
+  <div class="wish">✨ Your wish is safe now ✨</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
